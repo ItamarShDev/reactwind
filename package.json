@@ -88,7 +88,7 @@
     "@types/react": "^19.3.0",
     "@vitest/browser": "^5.1.2",
     "@vitest/browser-playwright": "^5.1.2",
-    "happy-dom": "^21.0.3",
+    "happy-dom": "^21.0.4",
     "oxfmt": "^0.73.0",
     "oxlint": "^1.88.0",
     "playwright": "^1.66.0",
